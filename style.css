@@ -2,15 +2,17 @@
 @media(max-width:1000px){.nav{gap:10px}.nav a{font-size:10px}.section{padding:80px 7%}.hero{padding-left:7%;padding-right:7%}.about-grid{gap:35px}}
 @media(max-width:760px){.site-header{height:66px;padding:0 6%}.menu-toggle{display:block}.nav{display:none;position:absolute;top:66px;left:0;right:0;background:#101b30;padding:18px 6%;flex-direction:column;gap:13px}.nav.open{display:flex}.nav a{font-size:13px}.hero{grid-template-columns:1fr;padding-top:75px;min-height:auto}.hero-art{height:300px;margin-top:20px}.scroll-note{display:none}.section{padding:72px 7%}.about-grid,.choice-layout,.evidence-grid{grid-template-columns:1fr}.career-grid,.future-grid{grid-template-columns:1fr}.profile-facts{grid-template-columns:1fr 1fr}.timeline:before{left:4px}.timeline article{grid-template-columns:1fr;gap:5px;padding-left:25px}.timeline article:before{left:0}.reflection-card{padding:25px}.section-heading{margin-bottom:32px}footer{padding:30px 7%}}
 .profile-photo {
-  text-align: center;
-  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 30px;
 }
 
 .profile-photo img {
-  width: 230px;
-  height: 230px;
+  width: 280px;
+  height: 280px;
   object-fit: cover;
+  object-position: center;
   border-radius: 50%;
   border: 5px solid #6c9cf4;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
 }
