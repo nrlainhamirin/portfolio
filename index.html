@@ -585,113 +585,226 @@
   </div>
 </section>
 
+
 <section class="section dark-section" id="evidence">
+
+  <style>
+    #evidence .project-gallery,
+    #evidence .certificate-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 25px;
+    }
+
+    #evidence .project-card,
+    #evidence .certificate-card {
+      background: #17263e;
+      border: 1px solid #34445f;
+      border-radius: 16px;
+      overflow: hidden;
+      padding: 18px;
+    }
+
+    #evidence .project-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      background: #0d172b;
+      border-radius: 10px;
+    }
+
+    #evidence .certificate-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    #evidence h3 {
+      margin: 12px 0;
+    }
+
+    #evidence .evidence-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: #83adff;
+      font-weight: 600;
+    }
+
+    #evidence .evidence-note {
+      color: #aab9ce;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 700px) {
+      #evidence .project-gallery,
+      #evidence .certificate-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
   <div class="section-heading">
     <p class="eyebrow">08 / PROOF & SOURCES</p>
-    <h2>Supporting Evidence<br><span>& References.</span></h2>
+    <h2>My Projects &<br><span>Achievements.</span></h2>
     <p class="section-sub">
-      Supporting documents, practical learning activities
-      and reliable references related to my career development.
+      A collection of my academic projects, application designs,
+      programming experience and professional learning achievements.
     </p>
   </div>
 
-  <div class="evidence-grid">
+  <h3>01 / My Projects</h3>
 
-    <div class="evidence-box">
-      <h3>My Supporting Evidence</h3>
+  <div class="project-gallery">
 
-      <ul class="check-list">
-        <li>
-          <strong>Personal E-Portfolio</strong><br>
-          My published portfolio website.
-          <a href="https://nrlainhamirin.github.io/portfolio/"
-             target="_blank" rel="noopener">
-            View my portfolio ↗
-          </a>
-        </li>
-
-        <li>
-          <strong>Programming Skills</strong><br>
-          Add screenshots of your HTML, CSS, JavaScript,
-          PHP, MySQL or Java learning activities.
-        </li>
-
-        <li>
-          <strong>UI/UX Design</strong><br>
-          Add your own Figma designs or Canva work.
-        </li>
-
-        <li>
-          <strong>Academic Projects</strong><br>
-          Add screenshots and descriptions of completed
-          coursework or programming projects.
-        </li>
-
-        <li>
-          <strong>Professional Development</strong><br>
-          Add relevant course certificates, training records
-          and your CV if available.
-        </li>
-
-        <li>
-          <strong>Career Research</strong><br>
-          Add screenshots or links to actual Web Developer
-          job advertisements.
-        </li>
-      </ul>
-
-      <p class="note">
-        Replace these descriptions with genuine screenshots,
-        documents and links from my own learning activities.
+    <article class="project-card">
+      <img src="assets/evidence/sipkis-project.png"
+           alt="SIPKIS Case Management System">
+      <h3>SIPKIS – Case Management System</h3>
+      <p class="evidence-note">
+        A web-based simulation system for case management
+        and social work intervention. Designed to support
+        lecturers and students in an academic environment.
       </p>
-    </div>
+      <p class="evidence-note">
+        Technologies: Laravel 12, PHP and Database.
+      </p>
+    </article>
 
-    <div class="references">
-      <h3>References & Learning Resources</h3>
+    <article class="project-card">
+      <img src="assets/evidence/bloodlife-project.png"
+           alt="BloodLife Mobile Application">
+      <h3>BloodLife – Mobile Application</h3>
+      <p class="evidence-note">
+        A mobile application related to blood donation,
+        featuring user authentication and a mobile interface.
+      </p>
+      <p class="evidence-note">
+        Technologies: Flutter, Dart and Firebase Authentication.
+      </p>
+    </article>
 
-      <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    <article class="project-card">
+      <img src="assets/evidence/studyspace-project.png"
+           alt="StudySpace Room Reservation Website">
+      <h3>StudySpace – Smart Study Room</h3>
+      <p class="evidence-note">
+        A study room reservation website that helps students
+        find and reserve suitable study spaces.
+      </p>
+      <p class="evidence-note">
+        Project: Web Application Development.
+      </p>
+      <a class="evidence-link"
+         href="https://nrlainhamirin.unisza.work/ci4_lab/"
          target="_blank" rel="noopener">
-        MDN Web Docs – Learn Web Development ↗
+        Visit StudySpace Website ↗
       </a>
+    </article>
 
-      <a href="https://owasp.org/www-project-top-ten/"
-         target="_blank" rel="noopener">
-        OWASP – Top 10 Web Application Security Risks ↗
-      </a>
-
-      <a href="https://owasp.org/www-project-web-security-testing-guide/"
-         target="_blank" rel="noopener">
-        OWASP – Web Security Testing Guide ↗
-      </a>
-
-      <a href="https://www.php.net/manual/en/"
-         target="_blank" rel="noopener">
-        PHP Official Documentation ↗
-      </a>
-
-      <a href="https://dev.mysql.com/doc/"
-         target="_blank" rel="noopener">
-        MySQL Official Documentation ↗
-      </a>
-
-      <a href="https://www.w3.org/WAI/standards-guidelines/wcag/"
-         target="_blank" rel="noopener">
-        W3C – Web Accessibility Guidelines ↗
-      </a>
-
-      <a href="https://www.comptia.org/certifications/security"
-         target="_blank" rel="noopener">
-        CompTIA – Security+ Certification ↗
-      </a>
-
-      <a href="https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
-         target="_blank" rel="noopener">
-        Cisco – CCNA Certification ↗
-      </a>
-    </div>
+    <article class="project-card">
+      <img src="assets/evidence/scamshield-design.png"
+           alt="ScamShield Figma UI UX Design">
+      <h3>ScamShield – Fintech Mobile App</h3>
+      <p class="evidence-note">
+        A mobile application interface concept designed
+        to promote scam awareness and help users recognise
+        suspicious online activities.
+      </p>
+      <p class="evidence-note">
+        Tool: Figma – UI/UX Design.
+      </p>
+    </article>
 
   </div>
+
+  <h3 style="margin-top:50px;">02 / Certificates & Achievements</h3>
+
+  <p class="evidence-note">
+    These certificates represent my participation in
+    professional learning programmes and continuous
+    development of digital skills.
+  </p>
+
+  <div class="certificate-gallery">
+
+    <article class="certificate-card">
+      <h3>Discover the Art of Prompting</h3>
+      <p class="evidence-note">Google / Coursera</p>
+      <a class="evidence-link"
+         href="assets/evidence/certificate-prompting.pdf"
+         target="_blank">View Certificate ↗</a>
+    </article>
+
+    <article class="certificate-card">
+      <h3>Introduction to AI</h3>
+      <p class="evidence-note">Google / Coursera</p>
+      <a class="evidence-link"
+         href="assets/evidence/certificate-introduction-ai.pdf"
+         target="_blank">View Certificate ↗</a>
+    </article>
+
+    <article class="certificate-card">
+      <h3>Maximize Productivity With AI Tools</h3>
+      <p class="evidence-note">Google / Coursera</p>
+      <a class="evidence-link"
+         href="assets/evidence/certificate-productivity.pdf"
+         target="_blank">View Certificate ↗</a>
+    </article>
+
+    <article class="certificate-card">
+      <h3>Stay Ahead of the AI Curve</h3>
+      <p class="evidence-note">Google / Coursera · November 2026</p>
+      <a class="evidence-link"
+         href="assets/evidence/certificate-ai-curve.pdf"
+         target="_blank">View Certificate ↗</a>
+    </article>
+
+    <article class="certificate-card">
+      <h3>Use AI Responsibly</h3>
+      <p class="evidence-note">Google / Coursera · November 2026</p>
+      <a class="evidence-link"
+         href="assets/evidence/certificate-ai-responsibly.pdf"
+         target="_blank">View Certificate ↗</a>
+    </article>
+
+    <article class="certificate-card">
+      <h3>Let's Excel with Canva</h3>
+      <p class="evidence-note">
+        UniSZA – Sekretariat Belia Harmoni · 12 November 2026
+      </p>
+      <a class="evidence-link"
+         href="assets/evidence/certificate-canva.png"
+         target="_blank">View Certificate ↗</a>
+    </article>
+
+  </div>
+
+  <h3 style="margin-top:50px;">03 / References & Learning Resources</h3>
+
+  <div class="references">
+    <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development"
+       target="_blank">MDN Web Docs – Web Development ↗</a>
+
+    <a href="https://owasp.org/www-project-top-ten/"
+       target="_blank">OWASP – Top 10 Security Risks ↗</a>
+
+    <a href="https://owasp.org/www-project-web-security-testing-guide/"
+       target="_blank">OWASP – Web Security Testing Guide ↗</a>
+
+    <a href="https://www.php.net/manual/en/"
+       target="_blank">PHP Official Documentation ↗</a>
+
+    <a href="https://dev.mysql.com/doc/"
+       target="_blank">MySQL Official Documentation ↗</a>
+
+    <a href="https://www.w3.org/WAI/standards-guidelines/wcag/"
+       target="_blank">W3C – Web Accessibility Guidelines ↗</a>
+  </div>
+
 </section>
+
   </main>
 
   <footer><a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span> MY PORTFOLIO</a><p>Individual E-Portfolio · CSA30203 Special Topics in Computer Network Security</p><p class="footer-small">Designed as a learning portfolio · [Your Name] · [Year]</p></footer>
